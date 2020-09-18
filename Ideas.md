@@ -1,0 +1,12 @@
+Sports:
+- Golf
+  - Green grass
+  - Golfer swings club
+  - Player is golf ball rag doll
+- Hurdles
+  - Player is rag doll 3rd person
+  - Player has to do hurdles in hurdle space
+  - On hurdle miss body goes into rag doll mode
+- Gymnastics
+  - Do cool tricks
+  - Goat simulator like rag doll points
